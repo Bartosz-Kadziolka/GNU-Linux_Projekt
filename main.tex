@@ -1,0 +1,162 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+
+% ---------------------------------------------------------
+% Theme
+% ---------------------------------------------------------
+\usetheme{metropolis}
+
+
+% Navigation symbols off
+\setbeamertemplate{navigation symbols}{}
+
+% Better spacing
+\setlength{\parskip}{0.4em}
+\metroset{
+    progressbar=frametitle,
+    numbering=fraction
+}
+\setbeamertemplate{itemize items}[circle]
+% ---------------------------------------------------------
+% Packages
+% ---------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[polish]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{outlines}
+\usepackage{appendixnumberbeamer}
+
+% ---------------------------------------------------------
+% Colors
+% ---------------------------------------------------------
+
+\definecolor{blueUJ}{HTML}{054C8A}
+\definecolor{goldUJ}{HTML}{edb508}
+\definecolor{light}{HTML}{F8F9FA}
+
+\setbeamercolor{palette primary}{bg=blueUJ, fg=white}
+
+\setbeamercolor{title}{fg=blueUJ}
+\setbeamercolor{frametitle}{fg=goldUJ}
+
+\setbeamercolor{progress bar}{fg=goldUJ}
+\setbeamercolor{alerted text}{fg=goldUJ}
+
+% ---------------------------------------------------------
+% Metadata
+% ---------------------------------------------------------
+\title[]{GNU/LINUX SyncSaves.sh}
+\subtitle{czyli jak rozwiązać problem który ma tylko jedna osoba na świecie.}
+\author[Bartosz Kądziołka]{Bartosz Kądziołka}
+\institute[WBBiB UJ]{Uniwersytet Jagielloński, Wydział Biochemii, Biofizyki i Biotechnologii }
+
+\date{\today}
+
+% ---------------------------------------------------------
+% Document
+% ---------------------------------------------------------
+\begin{document}
+
+% =========================================================
+% Title Slide
+% =========================================================
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% =========================================================
+% Table of Contents
+% =========================================================
+
+\begin{frame}{Table of Contents}
+    \tableofcontents
+\end{frame}
+
+% =========================================================
+% Wstęp
+% =========================================================
+\section{Wstęp}
+
+\begin{frame}{Wstęp}
+
+\begin{columns}
+
+\column{0.48\textwidth}
+
+\begin{itemize}
+    \item<1-> PPSSPP - emulator PSP\footnote{Emuluję jedynie własne kopie gier uzyskane legalnie.}
+    \item<2-> brak natywnego zapisu danych w chmurze
+
+    \item<3-> problem: 2 różne urządzenia
+    \begin{itemize}
+        \item<4-> Steam Deck
+        \item<5-> Komputer stacjonarny
+    \end{itemize}
+
+    \item<6-> byłoby super gdyby jednak był zapis w chmurze...
+    \item<7-> Tu wchodzi git(hub) i bash! (wow!)
+\end{itemize}
+
+\column{0.48\textwidth}
+
+\begin{figure}
+    \centering
+
+    \only<1>{
+        \includegraphics[
+            width=\linewidth
+        ]{THE_DREAM.png}
+    }
+
+    \only<2->{
+        \includegraphics[
+            width=\linewidth
+        ]{THE_REALITY.png}
+    }
+
+\end{figure}
+
+\end{columns}
+
+\end{frame}
+
+% ---------------------------------------------------------
+% Rozwiązanie
+% ---------------------------------------------------------
+
+\section{Rozwiązanie}
+
+\begin{frame}{Skrypt}
+    \begin{itemize}
+        \item<1-> Enter: 127 linii skryptu w bashu. 
+        \item<2-> Funkcje:
+        \begin{itemize}
+            \item<3-> Opcje jak w \textit{grep} czy \textit{ls};
+            \item<4-> Automatyczny pull, add, commit i push do repozytorium;
+            \item<5-> Funkcjonalność na Steam Decku zarówno z desktop mode jak i game mode.
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+\section{Prezentacja działania}
+\begin{frame}{Prezentacja działania na żywo}
+    Będzie się działo.
+\end{frame}
+\section{Koniec}
+\begin{frame}{Koniec}
+    Dziękuję za uwagę. \\
+    Użyte technologie:
+    \begin{itemize}
+        \item Bash
+        \item git
+        \item vim
+        \item \LaTeX \; beamer
+    \end{itemize}
+\end{frame}
+
+\end{document}
